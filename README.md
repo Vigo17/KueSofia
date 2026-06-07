@@ -1,0 +1,2 @@
+# KueSofia
+Tugas - K7
